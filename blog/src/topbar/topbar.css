@@ -1,0 +1,17 @@
+.top{
+    align-items: center;
+    background-color: yellow;
+    display: flex;
+    font-family: "Macondo", cursive;
+    height: 50px;
+    position: sticky;
+    top: 0;
+    width: 100%;
+}
+
+.topleft, .topright{
+    flex: 3;
+}
+.topcenter{
+    flex: 6;
+}
