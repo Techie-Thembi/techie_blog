@@ -10,15 +10,15 @@ export default function topbar() {
         </div>
         <div className="topcenter">
           <ul className="topleft">
-            <li>Home</li>
-            <li>Home</li>
-            <li>Home</li>
-            <li>Home</li>
+            <li className='topListItem'>Home</li>
+            <li className='topListItem'>Home</li>
+            <li className='topListItem'>Home</li>
+            <li className='topListItem'>Home</li>
           </ul>
         </div>
         <div className="topright">
           <img className='topImg' src="" alt="" />
-          <i class="fa fa-search" aria-hidden="true"></i>
+          <i className='searchIcon' class="fa-solid fa-magnifying-glass"></i>
         </div>
       </div>
     </div>

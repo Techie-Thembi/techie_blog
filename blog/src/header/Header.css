@@ -1,0 +1,26 @@
+.header{
+    margin-top: 60px;
+}
+.headerTitles{
+    align-items: center;
+    color: #444;
+    display: flex;
+    flex-direction: column;
+}
+.headerTitleS{
+    font-size: 20px;
+    position: absolute;
+    top: 18%;
+}
+.headerTitleL{
+    font-family: "Macondo", cursive;
+    font-size: 100px;
+    position: absolute;
+    top: 20%;
+}
+.headerImg{
+    height: 450px;
+    margin-top: 80px;
+    object-fit: cover;
+    width: 100%;
+}
