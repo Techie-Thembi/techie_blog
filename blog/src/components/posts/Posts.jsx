@@ -1,9 +1,10 @@
-import Post from '../post/Post'
+import Post from '../post/Post.jsx'
 import './Posts.css'
 
 export default function Posts() {
   return (
     <div className='posts'>
+      <Post/>
       <Post/>
       <Post/>
       <Post/>
